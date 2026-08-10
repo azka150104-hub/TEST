@@ -1,3 +1,17 @@
 # app.py
 import requests
 import deltax
+
+# Full bypass — returns the key string
+key = deltax.getKey("https://auth.platorelay.com/a?d=...")
+print(key)  # FREE_a4129b1c5091d3a8d86e5f3622e48a4a
+
+# prefer bit (advanced)
+# 1= linkvertise 2= lootlabs 4= workink
+key = deltax.getKey(url, service=1)
+
+
+# Just get a raw CAPTCHA token
+token = deltax.get_token()
+print(token)  # 7b574a58d3c14928828df590...
+
