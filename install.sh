@@ -16,7 +16,7 @@ printf '\n[3/5] Memasang dependensi...\n'
 pkg install -y lua53 tsu python figlet android-tools sqlite git
 
 printf '\n[4/5] Memasang paket Python...\n'
-pip install pyfiglet rich
+pip install pyfiglet rich curl_cffi requests pycryptodome cryptography numpy Pillow
 
 printf '\n[5/5] Selesai. Jalankan aplikasi dengan:\n'
 printf 'lua53 roblox-auto-rejoin.lua\n\n'
